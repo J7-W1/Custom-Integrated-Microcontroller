@@ -1,2 +1,3 @@
 # Custom-Integrated-Microcontroller
-stormworksで作成した機体に搭載された統合制御マイコンの詳細
+stormworksで作成した機体に搭載された統合制御マイコンの詳細情報
+
